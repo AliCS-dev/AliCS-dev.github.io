@@ -1,5 +1,4 @@
 # Engineer's Atlas
-I did used AI for help :)
 
 Engineering portfolio, built as a static Astro site with strict TypeScript
 and native CSS. The homepage opens with an interactive Engineering Atlas that
